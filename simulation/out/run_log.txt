@@ -1,0 +1,140 @@
+{
+ "tomato": {
+  "n_rows": 100,
+  "class_counts": {
+   "unripe": 17,
+   "ripe": 42,
+   "old": 41
+  },
+  "Majority baseline": {
+   "acc_mean": 0.17,
+   "acc_sd": 0.149,
+   "acc_min": 0.0,
+   "acc_max": 0.5,
+   "macro_f1": 0.124
+  },
+  "Spectral": {
+   "acc_mean": 0.76,
+   "acc_sd": 0.178,
+   "acc_min": 0.4,
+   "acc_max": 1.0,
+   "macro_f1": 0.784
+  },
+  "Gas": {
+   "acc_mean": 0.5,
+   "acc_sd": 0.194,
+   "acc_min": 0.3,
+   "acc_max": 0.8,
+   "macro_f1": 0.366
+  },
+  "Vision": {
+   "acc_mean": 0.92,
+   "acc_sd": 0.092,
+   "acc_min": 0.8,
+   "acc_max": 1.0,
+   "macro_f1": 0.909
+  },
+  "Fusion": {
+   "acc_mean": 0.92,
+   "acc_sd": 0.103,
+   "acc_min": 0.7,
+   "acc_max": 1.0,
+   "macro_f1": 0.917
+  },
+  "paired": {
+   "best_single": "Vision",
+   "mean_gain": -1.1102230246251566e-17,
+   "wilcoxon_p": 1.0,
+   "folds_fusion_better": 2,
+   "folds_tied": 5
+  },
+  "replicates": {
+   "n": 200,
+   "Spectral_mean": 0.82695,
+   "Gas_mean": 0.5359999999999999,
+   "Vision_mean": 0.89255,
+   "Fusion_mean": 0.89815,
+   "Spectral_p2.5": 0.73,
+   "Gas_p2.5": 0.43000000000000005,
+   "Vision_p2.5": 0.8300000000000001,
+   "Fusion_p2.5": 0.8400000000000001,
+   "Spectral_p97.5": 0.9,
+   "Gas_p97.5": 0.65,
+   "Vision_p97.5": 0.9402500000000001,
+   "Fusion_p97.5": 0.95,
+   "gain_mean": 0.004300000000000005,
+   "gain_p2_5": -0.04999999999999993,
+   "gain_p97_5": 0.06999999999999995,
+   "frac_fusion_wins": 0.485
+  }
+ },
+ "banana": {
+  "n_rows": 100,
+  "class_counts": {
+   "green": 9,
+   "ripe": 17,
+   "overripe": 74
+  },
+  "Majority baseline": {
+   "acc_mean": 0.74,
+   "acc_sd": 0.386,
+   "acc_min": 0.0,
+   "acc_max": 1.0,
+   "macro_f1": 0.284
+  },
+  "Spectral": {
+   "acc_mean": 0.95,
+   "acc_sd": 0.108,
+   "acc_min": 0.7,
+   "acc_max": 1.0,
+   "macro_f1": 0.886
+  },
+  "Gas": {
+   "acc_mean": 0.73,
+   "acc_sd": 0.333,
+   "acc_min": 0.1,
+   "acc_max": 1.0,
+   "macro_f1": 0.34
+  },
+  "Vision": {
+   "acc_mean": 0.92,
+   "acc_sd": 0.092,
+   "acc_min": 0.8,
+   "acc_max": 1.0,
+   "macro_f1": 0.822
+  },
+  "Fusion": {
+   "acc_mean": 0.97,
+   "acc_sd": 0.067,
+   "acc_min": 0.8,
+   "acc_max": 1.0,
+   "macro_f1": 0.928
+  },
+  "paired": {
+   "best_single": "Spectral",
+   "mean_gain": 0.020000000000000007,
+   "wilcoxon_p": 0.5,
+   "folds_fusion_better": 2,
+   "folds_tied": 8
+  },
+  "replicates": {
+   "n": 200,
+   "Spectral_mean": 0.9381,
+   "Gas_mean": 0.7371500000000001,
+   "Vision_mean": 0.93495,
+   "Fusion_mean": 0.9482499999999999,
+   "Spectral_p2.5": 0.89,
+   "Gas_p2.5": 0.67975,
+   "Vision_p2.5": 0.9,
+   "Fusion_p2.5": 0.9099999999999999,
+   "Spectral_p97.5": 0.9800000000000001,
+   "Gas_p97.5": 0.79,
+   "Vision_p97.5": 0.97,
+   "Fusion_p97.5": 0.99,
+   "gain_mean": 0.000949999999999997,
+   "gain_p2_5": -0.04025000000000014,
+   "gain_p97_5": 0.040000000000000036,
+   "frac_fusion_wins": 0.43
+  }
+ }
+}

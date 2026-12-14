@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.docx
+*.zip
+*.rar
+*.log
+CLAUDE.md
+graphify-out/
+.idea/
+.vscode/
+# photos (~65 MB, 100 jpgs); regenerate by running the collection rig
+train/sessions/
+# byte-identical duplicates of run_sample.py / spec_test.py
+selftest.py
+spectest.py
