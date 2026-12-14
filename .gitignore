@@ -13,3 +13,8 @@ train/sessions/
 # byte-identical duplicates of run_sample.py / spec_test.py
 selftest.py
 spectest.py
+
+# --- documentation and logs: only the root README.md is tracked ---
+*.md
+!/README.md
+simulation/out/run_log.txt

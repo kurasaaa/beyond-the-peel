@@ -172,7 +172,7 @@ repository; it is created by the collector.
 - Instrument issues logged in `train/errors.log` (not committed): the Arduino was not found on `/dev/ttyACM0` during one early attempt.
 
 **Simulated (NOT measured):** `simulation/simulate.py` generates 100 synthetic rows per produce seeded from the pilot, runs the four-way
-ablation and writes `simulation/out/` (`results.json`, `simulated_*.csv`, figures, `run_log.txt`). The gas curve in this generator is an
+ablation and writes `simulation/out/` (`results.json`, `simulated_*.csv` and figures). The gas curve in this generator is an
 explicit assumption. Its numbers (for example Fusion 0.92 tomato / 0.97 banana leave-one-fruit-out accuracy) are illustrative only and are
 **not experimental results**. The "_SIMULATED" Word documents that use them are not committed.
 
@@ -185,7 +185,7 @@ Other: `spec_test.py` is a hardware test (repeatability); no automated unit test
 - Ripeness is confounded with measurement order; gas references absorbed chamber drift.
 - Spectral channel depends on how the sample covers the aperture.
 - Planned (from the project report): randomise measurement order, take several empty-chamber references per session,
-  fit a fixed-aperture collar, and collect daily over the ripening period. Ablation script and `results.md`: not yet written.
+  fit a fixed-aperture collar, and collect daily over the ripening period. Ablation write-up of results: not yet written.
 - The 180 s dwell time is not yet validated (`config.py`: "run kinetics.py"; that script is not present).
 - Date discrepancy: data files and `config` give 26 Sept 2026; one report draft says 28 Sept.
 
