@@ -1,0 +1,14 @@
+# Analysis / simulation (any PC)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+python-docx
+# Data collection rig (Raspberry Pi only)
+flask
+opencv-python
+pyserial
+adafruit-circuitpython-as7341
+adafruit-circuitpython-bme680
+# picamera2: install with `sudo apt install python3-picamera2` on Raspberry Pi OS (not from pip)

@@ -139,8 +139,8 @@ majority-class baseline and a paired test across folds. Held-out test fruits in 
 On the Pi (rig attached):
 
 ```bash
-pip install pyserial adafruit-circuitpython-as7341 adafruit-circuitpython-bme680 opencv-python numpy flask pandas
-# picamera2 is normally installed via apt on Raspberry Pi OS
+pip install -r requirements.txt
+sudo apt install python3-picamera2   # Pi camera library comes from apt, not pip
 ```
 Flash `rig_control/rig_control.ino` to the Arduino Uno, then check `config.PORT`.
 
